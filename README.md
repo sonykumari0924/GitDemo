@@ -1,6 +1,6 @@
 # GitDemo
 This is a demo for git &amp; github class.
 
-# Name 
+### Name 
 Arpana Kumari
 
